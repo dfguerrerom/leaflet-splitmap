@@ -139,7 +139,10 @@ L.Control.SplitMap = L.Control.extend({
 
     this._leftLayers.forEach((left_layer)=> {
         if (left_layer.getContainer) {
-            left_layer.getContainer().style.clip = clipLeft
+            const container = left_layer.getContainer()
+            if (container) {
+                container.style.clip = clipLeft
+            }
         }
         else {
             left_layer.getPane().style.clip = clipLeft
@@ -148,7 +151,10 @@ L.Control.SplitMap = L.Control.extend({
 
     this._rightLayers.forEach((right_layer)=>{
         if (right_layer.getContainer) {
-            right_layer.getContainer().style.clip = clipRight
+            const container = right_layer.getContainer()
+            if (container) {
+                container.style.clip = clipRight
+            }
         }
         else {
             right_layer.getPane().style.clip = clipRight
