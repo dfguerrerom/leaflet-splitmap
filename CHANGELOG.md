@@ -3,6 +3,11 @@
 All notable changes to this project will be documented in this file.
 This project adheres to [Semantic Versioning](http://semver.org/).
 
+## [1.0.4] - 2025-10-29
+
+- FIXED: Properly dispose layer containers when removing control to prevent memory leaks
+- FIXED: Add null-check for getContainer() to handle cases where layers are already removed
+
 ## [leaflet-splitmap]
 
 - ADDED: Allows Leaflet version 0.7.7 through 1.x
