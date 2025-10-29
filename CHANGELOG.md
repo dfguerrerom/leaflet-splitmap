@@ -3,6 +3,10 @@
 All notable changes to this project will be documented in this file.
 This project adheres to [Semantic Versioning](http://semver.org/).
 
+## [1.0.5] - 2025-10-29
+
+- FIXED: Add null-check for getContainer() in _updateClip method to prevent errors during map interactions
+
 ## [1.0.4] - 2025-10-29
 
 - FIXED: Properly dispose layer containers when removing control to prevent memory leaks
