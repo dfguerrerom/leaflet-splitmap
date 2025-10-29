@@ -1,6 +1,6 @@
 {
   "name": "@dguerrero2020/leaflet-splitmap",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "Compare two Leaflet layers side by side",
   "main": "src/index.js",
   "scripts": {
